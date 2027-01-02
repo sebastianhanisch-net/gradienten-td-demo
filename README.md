@@ -74,7 +74,7 @@ Das Lager 5 × 2 ist ausgesucht: Es gehört zu den 9 von 84 Dreiermengen dieses 
 
 ## Tests
 
-230 Tests in `tests/`, seriell rund 4 bis 9 Minuten je nach Auslastung (Windows-Entwicklungsrechner; Messung dieser README, nicht im Test). Orakel: exakte Brüche mit Gauß-Elimination, Zustandsschleifen statt Matrizen, kleinste Quadrate auf den Residuen, schrittweises Zählen der Aktualisierungen und eine eigene SplitMix64- und Lernschleife in reinem Python.
+230 Tests in `tests/`, seriell rund 3 bis 9 Minuten je nach Auslastung (Windows-Entwicklungsrechner; Messung dieser README, nicht im Test). Orakel: exakte Brüche mit Gauß-Elimination, Zustandsschleifen statt Matrizen, kleinste Quadrate auf den Residuen, schrittweises Zählen der Aktualisierungen und eine eigene SplitMix64- und Lernschleife in reinem Python.
 
 ## Dateistruktur
 
